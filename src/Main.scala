@@ -8,7 +8,6 @@ object Main extends CommandsEntryPoint:
   override def description = "Manage local repositories."
 
   override def enableCompleteCommand = true
-  override def enableCompletionsCommand = true
 
   override def commands =
     Seq(NewCommand, RemoveCommand, ListCommand, CloneCommand, CompletionsCommand)
